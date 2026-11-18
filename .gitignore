@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# 本機環境變數（含密鑰）
+.env
