@@ -33,10 +33,11 @@
   a { color: var(--green); }
   .kofi { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--green);
     color: #fff; font-weight: 700; text-decoration: none; }
-  .get { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .badge { display: block; line-height: 0; }
+  .badge img { height: 48px; width: auto; }
   .btn { display: inline-block; padding: 10px 20px; border-radius: 999px; border: 1.5px solid var(--green);
     font-weight: 700; text-decoration: none; }
-  .btn.primary { background: var(--green); color: #fff; }
   .note { color: var(--muted); font-size: 15px; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 </style>
@@ -63,8 +64,8 @@
   <section id="download" hidden>
     <h2 data-i18n="download">下載來聊</h2>
     <ul class="get">
-      <li><a class="btn primary" href="https://apps.apple.com/tw/app/id6827056775" target="_blank" rel="noopener" data-i18n="appStore">iPhone：App Store 下載</a></li>
-      <li><a class="btn" href="https://app.oscarchiu.dev/loiliau/" target="_blank" rel="noopener" data-i18n="webApp">電腦或平板：開啟網頁版</a></li>
+      <li><a class="badge" href="https://apps.apple.com/tw/app/id6827056775" target="_blank" rel="noopener" data-i18n="appStore"><img src="badges/app-store-zh-tw.svg" alt="從 App Store 下載" height="48"></a></li>
+      <li><a class="btn" href="https://app.oscarchiu.dev/loiliau/" target="_blank" rel="noopener" data-i18n="webApp">開啟網頁版</a></li>
     </ul>
     <h3 data-i18n="androidTitle">Android：歡迎加入試用</h3>
     <p data-i18n="androidIntro">Android 版正在 Google Play 封閉測試，歡迎一起來試用、給意見：</p>
