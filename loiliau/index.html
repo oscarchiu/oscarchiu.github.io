@@ -33,6 +33,11 @@
   a { color: var(--green); }
   .kofi { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--green);
     color: #fff; font-weight: 700; text-decoration: none; }
+  .get { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .btn { display: inline-block; padding: 10px 20px; border-radius: 999px; border: 1.5px solid var(--green);
+    font-weight: 700; text-decoration: none; }
+  .btn.primary { background: var(--green); color: #fff; }
+  .note { color: var(--muted); font-size: 15px; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -53,6 +58,23 @@
   <header><div class="icon" aria-hidden="true">聊</div><h1 data-i18n="name">來聊 LoiLiau</h1></header>
   <p class="lead" data-i18n="lead">給長輩用的免費語音通話 app：家人幫忙設定一次，長輩之後只要點一下朋友就能撥出。</p>
   <p data-i18n="about">名字取自客家話的「來聊」（loi liau），就是「來坐、來講話」的意思。完全免費，不放廣告、不做追蹤，通話加密、不錄音。</p>
+
+  <!-- Hidden inside the app: users already have it, and App Review does not want other platforms promoted there. -->
+  <section id="download" hidden>
+    <h2 data-i18n="download">下載來聊</h2>
+    <ul class="get">
+      <li><a class="btn primary" href="https://apps.apple.com/tw/app/id6827056775" target="_blank" rel="noopener" data-i18n="appStore">iPhone：App Store 下載</a></li>
+      <li><a class="btn" href="https://app.oscarchiu.dev/loiliau/" target="_blank" rel="noopener" data-i18n="webApp">電腦或平板：開啟網頁版</a></li>
+    </ul>
+    <h3 data-i18n="androidTitle">Android：歡迎加入試用</h3>
+    <p data-i18n="androidIntro">Android 版正在 Google Play 封閉測試，歡迎一起來試用、給意見：</p>
+    <ol>
+      <li data-i18n="androidStep1">加入 Google 群組：<a href="https://groups.google.com/g/loiliau-testers" target="_blank" rel="noopener">loiliau-testers</a></li>
+      <li data-i18n="androidStep2">用同一個 Google 帳號<a href="https://play.google.com/apps/testing/dev.oscarchiu.loiliau" target="_blank" rel="noopener">成為測試者</a></li>
+      <li data-i18n="androidStep3">到 <a href="https://play.google.com/store/apps/details?id=dev.oscarchiu.loiliau" target="_blank" rel="noopener">Google Play</a> 下載安裝</li>
+    </ol>
+    <p class="note" data-i18n="androidNote">Google Play 頁面要先完成前兩步才看得到。</p>
+  </section>
 
   <h2 data-i18n="start">怎麼開始</h2>
   <ol>
@@ -86,6 +108,7 @@
   <script>
     if (new URLSearchParams(location.search).get('from') !== 'app') {
       document.getElementById('sponsor').hidden = false;
+      document.getElementById('download').hidden = false;
     }
   </script>
 
