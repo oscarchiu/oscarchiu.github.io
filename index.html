@@ -41,34 +41,23 @@
 
   <section class="wrap hero" id="top">
     <div class="hero-main">
-      <div class="hero-mark">
-        <div class="vu" aria-hidden="true">
-          <svg viewBox="0 0 120 70" fill="none"><path d="M14.9 43.6 A48 48 0 0 1 105.1 43.6" stroke="#A3AEBD" stroke-width="2"/><path d="M20.5 45.6 A42 42 0 0 1 99.5 45.6" stroke="#A3AEBD" stroke-width="4" stroke-dasharray="1 7"/><path d="M90.9 23.2 A48 48 0 0 1 105.1 43.6" stroke="#D9573B" stroke-width="5"/><line x1="60" y1="60" x2="75" y2="18.7" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round"/><circle cx="60" cy="60" r="5" fill="#F6F3EC"/></svg>
-          <svg viewBox="0 0 120 70" fill="none"><path d="M14.9 43.6 A48 48 0 0 1 105.1 43.6" stroke="#A3AEBD" stroke-width="2"/><path d="M20.5 45.6 A42 42 0 0 1 99.5 45.6" stroke="#A3AEBD" stroke-width="4" stroke-dasharray="1 7"/><path d="M90.9 23.2 A48 48 0 0 1 105.1 43.6" stroke="#D9573B" stroke-width="5"/><line x1="60" y1="60" x2="64" y2="16.2" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round"/><circle cx="60" cy="60" r="5" fill="#F6F3EC"/></svg>
-        </div>
-        <p class="label amber">iOS ／ FLUTTER ／ LARAVEL<span class="since"> — SINCE 2013</span></p>
-      </div>
       <h1 data-i18n="hero.title">做 App，<br>也做網站與後台。</h1>
       <p class="hero-lead" data-i18n="hero.lead">2013 年開始寫 iOS，也做 Laravel 網站與後台。在健康科技公司把檢測 App、後台和官網從開發做到上線，再一路維護到現在。</p>
       <div class="cta">
         <a class="btn" href="mailto:oscar@oscarchiu.dev" data-i18n="cta.mail">寄信洽談</a>
         <a class="btn ghost" href="https://lin.ee/7rR7uRyi" rel="noopener" data-i18n="cta.line">LINE 洽詢</a>
       </div>
-      <dl class="stats">
-        <div><dt>2013</dt><dd data-i18n="stat.ios">開始 iOS 開發</dd></div>
-        <div><dt>App→Web</dt><dd data-i18n="stat.full">前後端一手包</dd></div>
-        <div><dt>Health</dt><dd data-i18n="stat.health">健康科技背景</dd></div>
-      </dl>
     </div>
-
-    <article class="playing" id="work">
-      <p class="label muted"><span class="dot"></span><span data-i18n="work.label">NOW PLAYING · 作品</span></p>
-      <h2><span data-i18n="work.name">來聊</span> <span class="en-name">LoiLiau</span></h2>
-      <p data-i18n="work.desc">為 94 歲的奶奶做的語音通話 App：大按鈕、少步驟，打開就能撥給家人。</p>
-      <div class="wave" aria-hidden="true"><div class="bars"></div><div class="progress"><span></span></div></div>
-      <p class="tags"><span>FLUTTER</span><span>FIREBASE</span><span>WEBRTC</span></p>
-      <a class="demo" href="https://loiliau.ska.tw/" data-i18n="work.intro">認識來聊 →</a>
-    </article>
+    <a class="hero-icons" href="#work" aria-label="看作品">
+      <img src="images/ppe-bundle.jpg" alt="" class="i3">
+      <img src="images/line-pet.jpg" alt="" class="i2">
+      <img src="images/loiliau.jpg" alt="" class="i1">
+    </a>
+    <dl class="hero-facts">
+      <div><dt data-i18n="fact.skill.t">擅長</dt><dd data-i18n="fact.skill.d">iOS（Swift、SwiftUI）<br>Flutter 跨平台<br>Laravel 網站與後台</dd></div>
+      <div><dt data-i18n="fact.exp.t">經歷</dt><dd data-i18n="fact.exp.d">2013 年開始 iOS 開發<br>健康科技公司 App 與官網</dd></div>
+      <div><dt data-i18n="fact.work.t">合作</dt><dd data-i18n="fact.work.d">台北，以遠端為主<br>以「斯卡數位」承接</dd></div>
+    </dl>
   </section>
 
   <svg class="horizon" viewBox="0 0 1440 88" preserveAspectRatio="none" fill="none" aria-hidden="true">
@@ -107,29 +96,52 @@
     </div>
   </section>
 
-  <section class="wrap apps" id="apps">
+  <section class="wrap apps" id="work">
     <div class="section-head">
-      <h2 data-i18n="apps.title">其他作品</h2>
-      <p class="label brass">B-SIDE — MORE WORK</p>
+      <h2 data-i18n="apps.title">作品</h2>
+      <div class="shelf-nav" hidden>
+        <button type="button" class="prev" aria-label="上一組作品">‹</button>
+        <button type="button" class="next" aria-label="下一組作品">›</button>
+      </div>
     </div>
-    <article class="app-card">
-      <img class="app-icon" src="images/ppe-bundle.jpg" width="96" height="96" alt="PPE Bundle App icon" loading="lazy">
-      <div class="app-body">
-        <h3>PPE Bundle</h3>
-        <p data-i18n="apps.ppe.d">胸腔物理治療衛教 App：用圖文和影片教姿勢引流、背部扣擊與擴胸運動，並以日曆記錄每天的練習。2020 年獨立開發上架，支援繁中、英文與印尼文。</p>
-        <p class="tags"><span>iOS</span><span>SWIFT</span><span>UIKIT</span><span>ZH · EN · ID</span></p>
-        <a class="store" href="https://apps.apple.com/app/id1542432902" rel="noopener" data-i18n="apps.ppe.link">在 App Store 查看 →</a>
-      </div>
-    </article>
-    <article class="app-card">
-      <img class="app-icon" src="images/line-pet.jpg" width="96" height="96" alt="毛日子 App icon" loading="lazy">
-      <div class="app-body">
-        <h3><span data-i18n="apps.pet.name">毛日子</span> <span class="en-name">Pet Grooming Demo</span></h3>
-        <p data-i18n="apps.pet.d">寵物美容店的 LINE MINI App 示範：客人在 LINE 裡登記毛孩、閱讀同意事項並預約美容，店家在同一套系統確認委託、記錄每次美容與照片。登入身分由伺服器向 LINE 驗證，照片只有本人與店家看得到。</p>
-        <p class="tags"><span>LINE MINI APP</span><span>LIFF</span><span>TYPESCRIPT</span><span>CLOUDFLARE WORKERS</span></p>
-        <a class="store" href="https://line-pet-demo.ska-tw.workers.dev/" rel="noopener" data-i18n="apps.pet.link">開啟示範 →</a>
-      </div>
-    </article>
+    <div class="shelf" tabindex="0" aria-label="作品，可左右捲動">
+      <article class="work-card">
+        <div class="work-top">
+          <img src="images/loiliau.jpg" width="56" height="56" alt="來聊 LoiLiau App icon" loading="lazy">
+          <div><h3><span data-i18n="apps.loi.name">來聊</span> <span class="en-name">LoiLiau</span></h3><p class="work-year">2026</p></div>
+        </div>
+        <p class="work-desc" data-i18n="apps.loi.d">給長輩用的語音通話 App：大按鈕、少步驟，打開就能撥給家人。</p>
+        <p class="tags"><span>FLUTTER</span><span>FIREBASE</span><span>WEBRTC</span></p>
+        <div class="work-links">
+          <a class="badge" href="https://apps.apple.com/tw/app/id6827056775" rel="noopener" data-i18n="apps.loi.appstore"><img src="images/badges/app-store-zh-tw.svg" alt="從 App Store 下載" height="36"></a>
+          <a href="https://loiliau.ska.tw/app/" rel="noopener" data-i18n="apps.loi.web">網頁版</a>
+          <a href="https://loiliau.ska.tw/#download" rel="noopener" data-i18n="apps.loi.android">Android 測試</a>
+          <a href="https://loiliau.ska.tw/" rel="noopener" data-i18n="apps.loi.link">介紹頁</a>
+        </div>
+      </article>
+      <article class="work-card">
+        <div class="work-top">
+          <img src="images/line-pet.jpg" width="56" height="56" alt="毛日子 App icon" loading="lazy">
+          <div><h3><span data-i18n="apps.pet.name">毛日子</span> <span class="en-name">Pet Grooming Demo</span></h3><p class="work-year">2026</p></div>
+        </div>
+        <p class="work-desc" data-i18n="apps.pet.d">寵物美容店的 LINE MINI App：客人在 LINE 裡登記毛孩、預約美容，店家記錄每次美容與照片。</p>
+        <p class="tags"><span>LINE MINI APP</span><span>LIFF</span><span>CLOUDFLARE WORKERS</span></p>
+        <div class="work-links">
+          <a href="https://line-pet-demo.ska-tw.workers.dev/" rel="noopener" data-i18n="apps.pet.link">開啟示範</a>
+        </div>
+      </article>
+      <article class="work-card">
+        <div class="work-top">
+          <img src="images/ppe-bundle.jpg" width="56" height="56" alt="PPE Bundle App icon" loading="lazy">
+          <div><h3>PPE Bundle</h3><p class="work-year">2020</p></div>
+        </div>
+        <p class="work-desc" data-i18n="apps.ppe.d">胸腔物理治療衛教 App：用圖文和影片教姿勢引流與扣擊，以日曆記錄每天的練習。</p>
+        <p class="tags"><span>iOS</span><span>SWIFT</span><span>UIKIT</span></p>
+        <div class="work-links">
+          <a href="https://apps.apple.com/app/id1542432902" rel="noopener">App Store</a>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section class="wrap notes" id="notes">
@@ -172,6 +184,6 @@
     </div>
   </div>
 </footer>
-<script src="main.js?v=395726924beb"></script>
+<script src="main.js?v=7d9b5ba8f8a5"></script>
 </body>
 </html>

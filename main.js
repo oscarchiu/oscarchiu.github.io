@@ -1,15 +1,3 @@
-// Decorative waveform on the Now Playing card
-(function () {
-  var heights = [4, 10, 16, 12, 22, 30, 14, 8, 18, 26, 12, 6, 12, 20, 34, 16, 10, 14, 24, 12, 6, 14, 18, 10, 4, 8, 16, 22, 12, 6, 10, 4, 8, 14, 20, 10, 6, 12, 18, 26, 14, 8, 12, 6, 10, 6, 4, 4];
-  var bars = document.querySelector('.bars');
-  heights.forEach(function (h, i) {
-    var bar = document.createElement('i');
-    bar.style.height = h + 'px';
-    if (i < 18) bar.className = 'on';
-    bars.appendChild(bar);
-  });
-})();
-
 // 中／EN toggle. Chinese lives in the HTML; English replaces it by data-i18n key.
 (function () {
   var en = {
@@ -21,13 +9,12 @@
     'hero.lead': 'iOS developer since 2013, also building Laravel websites and admin backends. At a health-tech company I take diagnostic apps, their backends and the company websites from first build to launch, and keep them running.',
     'cta.mail': 'Email me',
     'cta.line': 'Chat on LINE',
-    'stat.ios': 'Building iOS since',
-    'stat.full': 'Front to back',
-    'stat.health': 'Health-tech domain',
-    'work.label': 'NOW PLAYING · WORK',
-    'work.name': '',
-    'work.desc': 'A voice-call app built for my 94-year-old grandmother: big buttons, few steps, open it and call family.',
-    'work.intro': 'Meet LoiLiau →',
+    'fact.skill.t': 'Focus',
+    'fact.skill.d': 'iOS (Swift, SwiftUI)<br>Flutter, cross-platform<br>Laravel sites and backends',
+    'fact.exp.t': 'Experience',
+    'fact.exp.d': 'Building iOS since 2013<br>Apps and websites at a health-tech company',
+    'fact.work.t': 'Working together',
+    'fact.work.d': 'Taipei, mostly remote<br>Contracted through Ska Digital',
     'svc.title': 'What I can build for you',
     'svc.1.t': 'iOS apps',
     'svc.1.d': 'New builds, maintenance and redesigns in Swift, UIKit and SwiftUI, including legacy Objective-C codebases.',
@@ -37,12 +24,17 @@
     'svc.3.d': 'Laravel sites, admin panels and APIs for your app; WordPress marketing sites.',
     'svc.4.t': 'Release & maintenance',
     'svc.4.d': 'TestFlight, App Store review and Fastlane automation, plus updates and troubleshooting after launch.',
-    'apps.title': 'More work',
-    'apps.ppe.d': 'A chest physiotherapy guide: illustrated steps and videos for postural drainage, percussion and chest expansion exercises, with a calendar to log daily practice. Built and shipped solo in 2020, in Traditional Chinese, English and Indonesian.',
-    'apps.ppe.link': 'View on the App Store →',
+    'apps.title': 'Work',
+    'apps.loi.name': '',
+    'apps.loi.d': 'A voice-call app for older people: big buttons, few steps, open it and call family.',
+    'apps.loi.appstore': '<img src="images/badges/app-store-en-us.svg" alt="Download on the App Store" height="36">',
+    'apps.loi.web': 'Web app',
+    'apps.loi.android': 'Android beta',
+    'apps.loi.link': 'About LoiLiau',
+    'apps.ppe.d': 'A chest physiotherapy guide: illustrated steps and videos for postural drainage and percussion, with a calendar to log daily practice.',
     'apps.pet.name': '',
-    'apps.pet.d': 'A LINE MINI App demo for a pet grooming salon: customers register their pets, read and accept the care notice, and book appointments inside LINE; the salon confirms bookings and logs each grooming session with photos in the same system. Sign-in is verified server-side with LINE, and photos are visible only to the owner and the salon.',
-    'apps.pet.link': 'Open the demo →',
+    'apps.pet.d': 'A LINE MINI App for a pet grooming salon: customers register pets and book inside LINE; the salon logs each visit with photos.',
+    'apps.pet.link': 'Open the demo',
     'notes.title': 'Experience',
     'notes.intro': 'At a health-tech company I own several diagnostic apps and the company websites, from development to long-term maintenance.',
     'notes.1': 'Women’s health tracking app: reads ovulation test strips with the phone camera, with Apple Health and Apple Watch wrist temperature. Joined in 2016; sole maintainer since 2020.',
@@ -88,4 +80,27 @@
       try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
     });
   });
+})();
+
+// Work shelf: one row that scrolls sideways; arrows appear only when there is more to see.
+(function () {
+  var shelf = document.querySelector('.shelf');
+  var nav = document.querySelector('.shelf-nav');
+  if (!shelf || !nav) return;
+  var prev = nav.querySelector('.prev'), next = nav.querySelector('.next');
+  function update() {
+    var max = shelf.scrollWidth - shelf.clientWidth;
+    nav.hidden = max <= 4;
+    prev.disabled = shelf.scrollLeft <= 4;
+    next.disabled = shelf.scrollLeft >= max - 4;
+  }
+  function go(dir) {
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    shelf.scrollBy({ left: dir * shelf.clientWidth * 0.9, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  prev.addEventListener('click', function () { go(-1); });
+  next.addEventListener('click', function () { go(1); });
+  shelf.addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
 })();
