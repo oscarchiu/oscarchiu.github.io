@@ -14,7 +14,7 @@
     'fact.exp.t': 'Experience',
     'fact.exp.d': 'Building iOS since 2013<br>Apps and websites at a health-tech company',
     'fact.work.t': 'Working together',
-    'fact.work.d': 'Taipei, mostly remote<br>Contracted through Ska Digital',
+    'fact.work.d': 'Taipei, mostly remote',
     'svc.title': 'What I can build for you',
     'svc.1.t': 'iOS apps',
     'svc.1.d': 'New builds, maintenance and redesigns in Swift, UIKit and SwiftUI, including legacy Objective-C codebases.',
@@ -44,8 +44,7 @@
     'contact.label': 'SESSION — REMOTE FIRST',
     'contact.title': 'Let’s talk about your product.',
     'contact.lead': 'Not sure what you need yet? That’s fine. We can scope it together, estimate the hours and ship in phases.',
-    'contact.line': 'LINE',
-    'contact.brand': 'Client projects run under my studio brand, Ska Digital: <a href="https://ska.tw/" rel="noopener">ska.tw</a>'
+    'contact.line': 'LINE'
   };
   var meta = {
     zh: { title: document.title, lang: 'zh-Hant-TW' },
